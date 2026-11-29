@@ -14,8 +14,8 @@ anyone to use.
 | `cobblefont.aseprite` | the drawing the font is made from, one letter per 9 x 15 cell on the `letters` layer |
 | `LICENSE` | the SIL Open Font License 1.1 |
 
-78 characters so far: `A` to `Z`, `a` to `z`, `0` to `9`, and `! " % ' ( ) + , - . / : ; ? ×`.
-More are on their way.
+97 characters: `A` to `Z`, `a` to `z`, `0` to `9`, every mark on an English keyboard, the multiplication
+sign and the long dash. Accented letters and curly quotes are not drawn yet.
 
 ## The shapes
 
