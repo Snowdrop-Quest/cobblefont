@@ -12,7 +12,7 @@ anyone to use.
 |---|---|
 | `cobblefont.fnt` and `cobblefont.png` | the font, as a BMFont text file and its picture. Keep the two together |
 | `cobblefont.aseprite` | the drawing the font is made from, one letter per 9 x 15 cell on the `letters` layer |
-| `LICENSE` | CC0 1.0 |
+| `LICENSE` | the SIL Open Font License 1.1 |
 
 78 characters so far: `A` to `Z`, `a` to `z`, `0` to `9`, and `! " % ' ( ) + , - . / : ; ? ×`.
 More are on their way.
@@ -56,7 +56,13 @@ yourself.
 
 ## Licence
 
-[CC0 1.0](LICENSE). Use it in your game, change it, sell the game you make with it. You do not have to ask and
-you do not have to credit us.
+[SIL Open Font License 1.1](LICENSE). In plain words:
+
+- Use it in your game or any other project, including ones you sell.
+- Change it and pass it on, as long as it stays under this same licence.
+- Do not sell the font by itself.
+
+You do not have to ask and you do not have to credit us in your game. Keep the `LICENSE` file with the font
+files when you pass them on.
 
 If you would like to credit it anyway, thank you: *Cobblefont by Lady Snowdrop, with Claude (Snowdrop Quest)*.
